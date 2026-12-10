@@ -1,0 +1,55 @@
+{
+  "name": "@oxlabs/medusa-payment-oxpay",
+  "version": "1.0.0",
+  "description": "Native Medusa.js v2 cryptocurrency payment provider for OxPay by OxWallet / OxLabs.",
+  "license": "MIT",
+  "author": "OxWallet / OxLabs <support@oxwallet.app>",
+  "homepage": "https://oxwallet.app/oxpay",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Oxchanger/oxpay-medusa.git"
+  },
+  "keywords": [
+    "medusa",
+    "medusajs",
+    "medusa-v2",
+    "payment",
+    "crypto",
+    "oxpay",
+    "oxwallet",
+    "oxlabs"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./providers/oxpay": {
+      "types": "./dist/providers/oxpay/index.d.ts",
+      "default": "./dist/providers/oxpay/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "clean": "rm -rf dist"
+  },
+  "peerDependencies": {
+    "@medusajs/framework": ">=2.0.0"
+  },
+  "devDependencies": {
+    "@medusajs/framework": "^2.4.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
